@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "5795122474",
+    "project_id": "fir-ggl-sign-in",
+    "storage_bucket": "fir-ggl-sign-in.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5795122474:android:2842b392faf966bd0ea253",
+        "android_client_info": {
+          "package_name": "com.example.firebase_ggl_sign_in"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "5795122474-pisna8pbi2v1779utctoj1us96gbsemq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.firebase_ggl_sign_in",
+            "certificate_hash": "dcd97c2597c2c9951f87f256a4f992e62fd76169"
+          }
+        },
+        {
+          "client_id": "5795122474-bscfm36eb5tg0bfnnd9evqkvn3mmctle.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-WLsKK5ok5sDmtVtZ5_pqOEfvZRzrZXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "5795122474-bscfm36eb5tg0bfnnd9evqkvn3mmctle.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
